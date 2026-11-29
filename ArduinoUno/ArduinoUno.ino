@@ -6,10 +6,10 @@
 #define DEBOUNCE_MS 500
 
 // Replace with your actual pins
-#define YP A1  
-#define XM A2  
-#define YM 8   
-#define XP 9   
+#define YP A3
+#define XM A2
+#define YM 9
+#define XP 8
 
 TouchScreen ts = TouchScreen(XP, YP, XM, YM, 300);
 
